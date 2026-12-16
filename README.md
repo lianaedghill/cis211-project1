@@ -1,7 +1,6 @@
 # Project #1: AI-assisted learning portfolio
 
-This is the **incomplete student starter**, not a finished project.
-Complete the TODO sections using the Project #1 guide and PROJECT_SPEC.md.
+
 
 ## Files
 - app.py: supplied three-page navigation and incomplete page bodies.
@@ -27,4 +26,14 @@ This learning portfolio was created to showcase the skills I developed throughou
 -Home: Introduces me and shows my skills, intrests, and goals.
 -Coursework: Showcases two previous labs and explains what i learned from each assignment.
 -Event Planner: Allows users to estimate the cost of a campus event, calculate discounts, and determine whether they are within their budget.
-##Live Streamlit URL
+## Live Streamlit URL
+https://cis211-project1-fiaixat2smw78s2bafxnd4.streamlit.app/coursework
+## How to Run the App
+Install the required packages using:
+python -m pip install -r requirements.txt
+Run the app using:
+python -m streamlit run app.py
+## Credits and AI Assistance
+The starter files and project instructions were provided by Professor Jairam. I used ChatGPT to help me understand coding concepts, trouble shooting errors,and organzizing my project. I tested the app to make sure it worked correctly.
+## Known Limitations
+All events prices are fictional. The app does not book events, accept payments,or save customer records. AI was used as assistance during development, but does not required an AI subscription or API key to run.
