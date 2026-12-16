@@ -14,10 +14,26 @@ def calculate_event_cost(attendees, package, room):
     """
     # TODO 1: Look up the unit price and room fee, calculate all four amounts,
     # and RETURN a dictionary. Do not print or display values in this function.
-    pass
+    unit_price = REFRESHMENT_PRICES[package]
+    room_fee = ROOM_FEES[room]
+    subtotal= round(attendees * unit_price, 2)
+
+    if attendees >= 50:
+        discount = round(subtotal * 0.10, 2)
+    else:
+        discount = 0.00
+    
+    total = round(subtotal - discount + room_fee, 2)
+
+    return {
+        "subtotal": subtotal,
+        "discount": discount,
+        "room_fee": room_fee,
+        "total": total
+    }
 
 
 def budget_balance(budget, total):
     """Return the budget minus the total, rounded to two decimal places."""
     # TODO 2: Return the remaining budget. A negative value means over budget.
-    pass
+    return round(budget - total, 2)

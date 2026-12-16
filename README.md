@@ -21,12 +21,10 @@ Run the calculation checks in another terminal:
 python -m unittest -v test_planner.py
 ```
 
-## Finish this README before submission
-Replace this section with your app purpose and audience, page descriptions, actual live
-Streamlit URL, how to run the app, supplied/AI-assisted material credits, and known limits.
-Keep an accurate statement that the rates are fictional and the app does not book an
-event, take payment, or save a customer record. AI use is for development; this app
-must NOT require a model API key or an AI subscription to run.
-
-Only public-safe source belongs here. Put your private report, AI log, screenshots,
-and identification details in Brightspace, not GitHub. Preserve earlier lab repositories.
+## App Purpose and Audience
+This learning portfolio was created to showcase the skills I developed throughout my CIS211 course. The app is designed for students, instructors, and anyone iterested in learning about Python and Streamlit.
+## App Pages
+-Home: Introduces me and shows my skills, intrests, and goals.
+-Coursework: Showcases two previous labs and explains what i learned from each assignment.
+-Event Planner: Allows users to estimate the cost of a campus event, calculate discounts, and determine whether they are within their budget.
+##Live Streamlit URL
